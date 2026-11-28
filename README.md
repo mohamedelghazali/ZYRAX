@@ -25,7 +25,7 @@ The long-term direction is an **Intelligent Network Threat Detection & Defense V
 - Network forensics with provenance, timelines, and integrity-verifiable evidence.
 - Human-controlled incident investigation, response documentation, and recovery verification.
 
-The current development line adds bounded Zeek/Suricata/PCAP ingestion, deterministic explainable detection, and offline five-minute behavioral volume baselines. See [Behavioral Baselines](docs/BASELINES.md). See [Telemetry Ingestion](docs/TELEMETRY.md) and [Detection Engine](docs/DETECTION.md). Statistical baselines, machine learning, multi-user RBAC, and forensic acquisition remain deferred until representative reviewed data and explicit operational requirements exist.
+The current development line adds bounded Zeek/Suricata/PCAP ingestion, deterministic explainable detection, and offline five-minute behavioral volume baselines. See [Behavioral Baselines](docs/BASELINES.md) and [Detection Validation Corpus](docs/VALIDATION.md). See [Telemetry Ingestion](docs/TELEMETRY.md) and [Detection Engine](docs/DETECTION.md). Statistical baselines, machine learning, multi-user RBAC, and forensic acquisition remain deferred until representative reviewed data and explicit operational requirements exist.
 
 ## Safety envelope (server-enforced)
 
